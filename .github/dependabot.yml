@@ -20,15 +20,15 @@ updates:
       # Minor and patch updates arrive together; a major update stays in its
       # own pull request so it can be judged on its own.
       production-dependencies:
-        dependency-type: "production"
+        dependency-type: 'production'
         update-types:
-          - "minor"
-          - "patch"
+          - 'minor'
+          - 'patch'
       development-dependencies:
-        dependency-type: "development"
+        dependency-type: 'development'
         update-types:
-          - "minor"
-          - "patch"
+          - 'minor'
+          - 'patch'
   - package-ecosystem: github-actions
     directory: '/'
     schedule:
@@ -42,4 +42,4 @@ updates:
     groups:
       github-actions:
         patterns:
-          - "*"
+          - '*'
